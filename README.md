@@ -59,7 +59,7 @@ Desarrollo web                    ███████████████�
 [![Web](https://img.shields.io/badge/Web-adrianmarquez.es-C9A84C?style=for-the-badge&logo=google-chrome&logoColor=white)](https://adrianmarquez.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Adrián_Márquez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrian-marquez-corral/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-630_780_358-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/34630780358)
-[![Email](https://img.shields.io/badge/Email-adrymarquez96@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adrymarquez96@gmail.com)
+[![Email](https://img.shields.io/badge/Email-hola@adrianmarquez.es-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hola@adrianmarquez.es)
 
 ---
 
